@@ -1,0 +1,49 @@
+name: Render approved videos
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hocgihocdi-video-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install system dependencies
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Render up to 3 approved blocks and update Google Doc
+        env:
+          GOOGLE_DOC_ID: ${{ secrets.GOOGLE_DOC_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SERVICE_ACCOUNT_JSON_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON_B64 }}
+          OUTPUT_ENDPOINT_URL: ${{ secrets.OUTPUT_ENDPOINT_URL }}
+          OUTPUT_ENDPOINT_TOKEN: ${{ secrets.OUTPUT_ENDPOINT_TOKEN }}
+          TTS_VOICE: vi-VN-HoaiMyNeural
+          TTS_RATE: +7%
+        run: python -m src.google_doc_worker
+      - name: Upload MP4 artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hocgihocdi-mp4-${{ github.run_number }}
+          path: out/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14

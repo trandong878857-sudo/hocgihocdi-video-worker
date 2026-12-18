@@ -1,0 +1,13 @@
+[
+  {
+    "question_id": "Q_DEMO_001",
+    "bm_code": "BM_TK_01",
+    "status": "[4_ULTRA_APPROVED]",
+    "title": "Tính nhanh giá trị biểu thức",
+    "beats": [
+      {"visual": "Đọc đề bài và nhận diện dạng toán", "tts": "Mở đầu, ta nhận diện dạng toán này. [nghỉ 0.3s]"},
+      {"visual": "Áp dụng công thức nhanh\\nKết quả: 12", "formula": "a + b = 12", "tts": "Áp dụng công thức nhanh, ta có a cộng b bằng mười hai."},
+      {"visual": "Đáp án đúng: 12\\nXem lại: BM_TK_01", "tts": "Vậy đáp án là mười hai. [nghỉ 0.2s] Nếu quên công thức, xem nhanh BM_TK_01."}
+    ]
+  }
+]

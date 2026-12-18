@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+out/
+*.mp4
+*.mp3
+*.wav
+*.json.bak
+service-account*.json
+.env

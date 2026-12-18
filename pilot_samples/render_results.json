@@ -1,0 +1,23 @@
+[
+  {
+    "question_id": "8861",
+    "path": "pilot_out/8861.mp4",
+    "duration_seconds": 17.67,
+    "size_bytes": 361320,
+    "size_mb": 0.34
+  },
+  {
+    "question_id": "14",
+    "path": "pilot_out/14.mp4",
+    "duration_seconds": 22.47,
+    "size_bytes": 425009,
+    "size_mb": 0.41
+  },
+  {
+    "question_id": "4",
+    "path": "pilot_out/4.mp4",
+    "duration_seconds": 25.67,
+    "size_bytes": 516342,
+    "size_mb": 0.49
+  }
+]

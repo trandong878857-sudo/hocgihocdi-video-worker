@@ -1,0 +1,38 @@
+[
+  {
+    "question_id": "8861",
+    "title": "Lớp 11 · Mẫu số liệu ghép nhóm",
+    "bm_code": "BM_TK_02 · BM_MT_05",
+    "source_status": "[3_GPT_POLISHED]",
+    "status": "[4_ULTRA_APPROVED]",
+    "beats": [
+      {"visual": "Dữ liệu ghép nhóm: 5 nhóm\nTần số nᵢ và đại diện cᵢ\nXác định phương sai mẫu", "formula": "BM_TK_02", "tts": "Ghép năm nhóm, tính phương sai mẫu. [nghỉ 0.3s] Nhớ tính trung bình trước nhé."},
+      {"visual": "Tính trung bình cộng\n(20·150 + 75·250 + 70·350 + 25·450 + 10·550) / 200", "formula": "x̄ = 315", "tts": "Trung bình bằng tổng tích tần số và đại diện, chia hai trăm. [nghỉ 0.3s] Kết quả là ba trăm mười lăm."},
+      {"visual": "Tính phương sai\nKết quả: 9775\nChọn A", "formula": "s² = 9775", "tts": "Phương sai bằng tổng bình phương đại diện nhân tần số chia hai trăm, trừ bình phương trung bình. [nghỉ 0.3s] Ra chín nghìn bảy trăm bảy mươi lăm. Chọn A."}
+    ]
+  },
+  {
+    "question_id": "14",
+    "title": "Lớp 12 · Tính đơn điệu và cực trị",
+    "bm_code": "BM_GT_01",
+    "source_status": "[3_GPT_POLISHED]",
+    "status": "[4_ULTRA_APPROVED]",
+    "beats": [
+      {"visual": "Hàm số phân thức\ny = (2x − 1) / (x + 1)\nTìm tập xác định", "formula": "D = R trừ {-1}", "tts": "Tìm tập xác định D bằng R trừ đi âm một. [nghỉ 0.3s] Áp dụng công thức đạo hàm nhanh cho hàm phân thức."},
+      {"visual": "Tính đạo hàm\ny phẩy = 3 / (x + 1)²\nKết quả dương", "formula": "y′ = 3/(x+1)² > 0", "tts": "Đạo hàm y phẩy bằng ba chia cho x cộng một bình phương. [nghỉ 0.3s] Vì mẫu luôn dương và tử là ba dương, nên y phẩy luôn lớn hơn không."},
+      {"visual": "Đồng biến trên từng khoảng\n(-∞; −1) và (−1; +∞)\nĐáp án B", "formula": "Chọn B", "tts": "Hàm đồng biến trên khoảng từ âm vô cùng đến âm một, và từ âm một đến dương vô cùng. [nghỉ 0.3s] Không liên tục nên không đồng biến trên toàn R trừ âm một. Chọn B."}
+    ]
+  },
+  {
+    "question_id": "4",
+    "title": "Lớp 11 · Hai đường thẳng song song",
+    "bm_code": "BM_HH_01 · BM_TK_02",
+    "source_status": "[3_GPT_POLISHED]",
+    "status": "[4_ULTRA_APPROVED]",
+    "beats": [
+      {"visual": "Hai cột đèn AB và CD\nAB = 4 m · CD = 6 m\nHai dây cắt nhau tại M", "formula": "Tìm độ cao M", "tts": "Hai dây chéo cắt nhau, điểm M cao bao nhiêu? [nghỉ 0.3s] AB bốn mét, CD sáu mét, tìm độ cao M."},
+      {"visual": "Gọi MH = h\nAB, CD, MH cùng song song\nÁp dụng định lý Thalès", "formula": "h/4 + h/6 = 1", "tts": "Gọi MH bằng h. Vì song song nên ta có h trên bốn cộng h trên sáu bằng một. [nghỉ 0.3s] Rút gọn được năm h trên mười hai bằng một, suy ra h bằng hai phẩy bốn mét."},
+      {"visual": "Độ cao điểm M\nKết quả: 2,4 m\nĐáp án B", "formula": "h = 12/5 = 2,4 m", "tts": "Đáp án B, độ cao hai phẩy bốn mét. [nghỉ 0.3s] Ghi nhớ công thức tổng phân thức, luyện thêm để chắc kiến thức nhé."}
+    ]
+  }
+]
