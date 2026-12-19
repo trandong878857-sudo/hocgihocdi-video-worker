@@ -7,7 +7,7 @@ Xưởng render video dọc 9:16 chạy một lần trên GitHub Actions, không
 1. Tạo GitHub repository `hocgihocdi-video-worker` và bật GitHub Actions.
 2. Vào **Settings → Secrets and variables → Actions**, thêm:
    - `GOOGLE_SERVICE_ACCOUNT_JSON`: toàn bộ JSON service account (hoặc dùng `GOOGLE_SERVICE_ACCOUNT_JSON_B64`). Chia sẻ Google Doc cho email service account với quyền Editor.
-   - `GOOGLE_DOC_ID`: `1qY8Zo6xGrCIMHIKKYeoJpGNDVuexjPYt_wEJM48EsEk`.
+   - `GOOGLE_DOC_ID`: `<doc-id-cua-ban>`.
    - `OUTPUT_ENDPOINT_URL` (tuỳ chọn): endpoint nhận multipart `video` và trường `question_id`; nếu bỏ trống, workflow lưu MP4 thành artifact.
    - `OUTPUT_ENDPOINT_TOKEN` (tuỳ chọn): Bearer token cho endpoint.
 3. Vào **Actions → Render approved videos → Run workflow** để chạy thử. Cron `*/30 * * * *` chạy mỗi 30 phút.
