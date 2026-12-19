@@ -2,22 +2,22 @@
   {
     "question_id": "8861",
     "path": "pilot_out/8861.mp4",
-    "duration_seconds": 17.67,
-    "size_bytes": 361320,
-    "size_mb": 0.34
+    "duration_seconds": 23.7,
+    "size_bytes": 462883,
+    "size_mb": 0.44
   },
   {
     "question_id": "14",
     "path": "pilot_out/14.mp4",
-    "duration_seconds": 22.47,
-    "size_bytes": 425009,
-    "size_mb": 0.41
+    "duration_seconds": 28.53,
+    "size_bytes": 558459,
+    "size_mb": 0.53
   },
   {
     "question_id": "4",
     "path": "pilot_out/4.mp4",
-    "duration_seconds": 25.67,
-    "size_bytes": 516342,
-    "size_mb": 0.49
+    "duration_seconds": 30.63,
+    "size_bytes": 585114,
+    "size_mb": 0.56
   }
 ]
